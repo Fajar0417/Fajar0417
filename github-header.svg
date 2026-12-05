@@ -1,0 +1,70 @@
+<svg width="1200" height="340" viewBox="0 0 1200 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="background" x1="65" y1="20" x2="1130" y2="330" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#080D1B"/>
+      <stop offset="0.55" stop-color="#101B35"/>
+      <stop offset="1" stop-color="#17113A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="270" y1="0" x2="930" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="0.52" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#C084FC"/>
+    </linearGradient>
+    <radialGradient id="blueGlow" cx="0" cy="0" r="1" gradientTransform="translate(1000 65) rotate(135) scale(300 190)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="purpleGlow" cx="0" cy="0" r="1" gradientTransform="translate(180 300) rotate(-25) scale(280 150)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C3AED" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" stroke="#94A3B8" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+    <filter id="softBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="340" rx="28" fill="url(#background)"/>
+  <rect width="1200" height="340" rx="28" fill="url(#grid)"/>
+  <rect width="1200" height="340" rx="28" fill="url(#blueGlow)"/>
+  <rect width="1200" height="340" rx="28" fill="url(#purpleGlow)"/>
+
+  <circle cx="1020" cy="75" r="90" fill="#3B82F6" fill-opacity=".22" filter="url(#softBlur)"/>
+  <circle cx="160" cy="300" r="78" fill="#8B5CF6" fill-opacity=".18" filter="url(#softBlur)"/>
+
+  <rect x="34" y="28" width="1132" height="284" rx="23"
+        fill="#FFFFFF" fill-opacity=".035"
+        stroke="#FFFFFF" stroke-opacity=".16"/>
+  <rect x="35" y="29" width="1130" height="1.5" rx=".75" fill="url(#accent)" fill-opacity=".8"/>
+
+  <g opacity=".7">
+    <circle cx="78" cy="68" r="4" fill="#38BDF8"/>
+    <circle cx="96" cy="68" r="4" fill="#818CF8"/>
+    <circle cx="114" cy="68" r="4" fill="#C084FC"/>
+  </g>
+
+  <text x="600" y="133" text-anchor="middle"
+        fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif"
+        font-size="43" font-weight="700" letter-spacing="-1.2">
+    Fajar Ferdiansyah
+  </text>
+  <text x="600" y="178" text-anchor="middle"
+        fill="#CBD5E1" font-family="Inter,Segoe UI,Arial,sans-serif"
+        font-size="22" font-weight="500">
+    Full-Stack Web Developer
+  </text>
+
+  <rect x="425" y="207" width="350" height="2.5" rx="1.25" fill="url(#accent)"/>
+  <text x="600" y="244" text-anchor="middle"
+        fill="#93C5FD" font-family="Inter,Segoe UI,Arial,sans-serif"
+        font-size="14" font-weight="600" letter-spacing="2.5">
+    BUILDING IDEAS INTO DIGITAL SOLUTIONS
+  </text>
+  <text x="600" y="276" text-anchor="middle"
+        fill="#94A3B8" font-family="Inter,Segoe UI,Arial,sans-serif"
+        font-size="14">
+    Ciamis, Indonesia  •  Open to learning and collaboration
+  </text>
+</svg>
