@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="assets/github-header.svg" width="100%" alt="Fajar Ferdiansyah — Full-Stack Web Developer" />
+ <img
+    src="https://raw.githubusercontent.com/Fajar0417/Fajar0417/main/assets/github-header.svg"
+    width="100%"
+    alt="Fajar Ferdiansyah - Full Stack Web Developer"
+  />
 </p>
 
 <h1 align="center">Hi, I'm Fajar Ferdiansyah 👋</h1>
