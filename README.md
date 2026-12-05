@@ -31,9 +31,9 @@
 ---
 
 ### 📫 Connect With Me
-- 🌐 Portfolio (Coming Soon)
+- 🌐 Portfolio: https://www.fajarportfolio.my.id/id
 - 📷 Instagram: fajar_jay17
-- 💼 LinkedIn: Fajar Ferdiansyah
+- 💼 LinkedIn: www.linkedin.com/in/fajar-aja
 
 ---
 
