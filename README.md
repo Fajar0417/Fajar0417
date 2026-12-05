@@ -6,8 +6,8 @@
   />
 </p>
 
-<h1 align="center">Hi, I'm Fajar Ferdiansyah 👋</h1>
-<h3 align="center">Full-Stack Web Developer · Indonesia 🇮🇩</h3>
+<!-- <h1 align="center">Hi, I'm Fajar Ferdiansyah 👋</h1>
+<h3 align="center">Full-Stack Web Developer · Indonesia 🇮🇩</h3> -->
 
 <p align="center">
   I build modern, responsive, and functional websites and web applications.
